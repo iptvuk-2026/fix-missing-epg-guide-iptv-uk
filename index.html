@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to Fix Missing EPG (TV Guide) on IPTV Smarters and TiviMate | IPTV UK</title>
+<meta name="description" content="Fix a missing or blank EPG TV guide on IPTV Smarters Pro and TiviMate: refresh the guide, check Xtream Codes and M3U guide links, fix the clock and time zone, and know when the fault is provider-side.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="https://iptvuk.store/">IPTV <span>UK</span></a>
+    <nav class="top-nav">
+      <a href="https://iptvuk.store/">Home</a>
+      <a href="https://iptvuk.store/pricing/">Pricing</a>
+      <a href="https://iptvuk.store/guides/epg/">EPG Guide</a>
+      <a href="https://iptvuk.store/faq/">FAQ</a>
+      <a class="nav-cta" href="https://iptvuk.store/pricing/">Get IPTV UK</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="kicker">EPG Fixes &middot; IPTV Smarters &middot; TiviMate &middot; TV Guide</p>
+        <h1>How to Fix Missing EPG (TV Guide) on IPTV Smarters and TiviMate</h1>
+        <p class="lede">Channels playing while the programme guide sits blank is a common UK IPTV annoyance — and one of the most fixable, usually within minutes.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="https://iptvuk.store/pricing/">See IPTV UK Plans</a>
+          <a class="btn btn-ghost" href="https://iptvuk.store/help/iptv-epg-not-updating/">EPG Help at IPTV UK</a>
+        </div>
+        <p class="hero-note">Recommended service throughout this guide: <a href="https://iptvuk.store/">IPTV UK at iptvuk.store</a>.</p>
+      </div>
+      <div class="board" aria-hidden="true">
+        <p class="board-head">TV GUIDE &mdash; TODAY</p>
+        <p><span>18:00</span> News at Six</p>
+        <p><span>19:00</span> Evening Drama</p>
+        <p><span>20:00</span> Live Football</p>
+        <p><span>22:00</span> Film of the Night</p>
+        <p class="board-foot">Guide restored &#10003;</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap layout">
+  <article>
+  <section>
+    <h2>The Short Answer First</h2>
+    <p>If your EPG — the electronic programme guide, the on-screen TV guide — is missing, blank or stuck showing &ldquo;no information&rdquo;, start with the simplest fix: force a guide refresh inside the player, then close and reopen the app. In TiviMate that is Settings, then EPG, then Update EPG. In IPTV Smarters Pro, look in Settings for the EPG or guide option and refresh or re-download the guide data; exact wording varies between versions. If that fails, check how you signed in. An Xtream Codes login should fetch the guide automatically, while an M3U playlist usually needs a separate XMLTV guide link added by hand — a missing guide link is the single most common cause of a permanently blank guide. Finally, check the device clock and time zone: a wrong date makes a healthy guide look empty. Our recommended subscription is <a href="https://iptvuk.store/">IPTV UK</a> — see the <a href="https://iptvuk.store/pricing/">pricing page</a> — and its own <a href="https://iptvuk.store/help/iptv-epg-not-updating/">EPG not updating</a> help page covers the same ground from the provider side.</p>
+    <p>Do not reinstall the app or clear its data first: clearing data wipes your login and favourites, and rarely fixes what a refresh would not.</p>
+  </section>
+
+  <section>
+    <h2>Why the Guide Goes Missing</h2>
+    <p>It helps to understand what the EPG actually is. The guide is a separate data feed from the channels themselves. Your player downloads a listings file — usually in XMLTV format — that maps each channel to programme titles, start and finish times and descriptions, then matches those listings to the channels in your playlist. The streams can be flawless while the guide is broken, because the two travel separately. New to the basics? Our <a href="https://iptvuk.store/guides/epg/">EPG guide</a> and <a href="https://iptvuk.store/guides/what-is-iptv/">what is IPTV?</a> explain the moving parts.</p>
+    <p>That matching step is where most failures live. Each channel carries an identifier, often called a tvg-id, and the guide file uses the same identifier to attach listings. If they do not line up — an edited playlist, a renamed category, changed provider naming — those channels show no information even though the guide downloaded. Simpler causes include a failed download, an expired cache never replaced, a refresh setting of rarely or never, or a provider-side hiccup. A wrong device clock is sneakiest of all: the player looks for listings at the wrong date and finds nothing.</p>
+    <table>
+      <thead><tr><th>What you see</th><th>Most likely cause</th><th>First fix</th></tr></thead>
+      <tbody>
+        <tr><td>Every channel blank</td><td>Guide never downloaded, or no guide link added</td><td>Force an EPG update; check the guide source</td></tr>
+        <tr><td>Some channels blank</td><td>Channel identifiers do not match the guide</td><td>Refresh playlist and guide; ask provider</td></tr>
+        <tr><td>Guide stops after today</td><td>Short guide window or stale cache</td><td>Update EPG; check refresh interval</td></tr>
+        <tr><td>Times shifted by an hour</td><td>Time zone or clock offset</td><td>Set automatic date, time and UK time zone</td></tr>
+        <tr><td>Was fine yesterday</td><td>Expired cache or provider-side hiccup</td><td>Refresh; wait and retry; check another device</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Before You Start: Three Quick Checks</h2>
+    <h3>1. Check the device clock and time zone</h3>
+    <p>Open the device settings and set date and time to automatic, with the United Kingdom time zone. Unplugged televisions and travelled boxes drift into this trap. Then reopen the player and give the guide a minute to reload. Confirm the device is actually online too; our <a href="https://iptvuk.store/guides/iptv-internet-speed/">internet speed guide</a> and <a href="https://iptvuk.store/help/iptv-buffering/">buffering fixes</a> help if playback is also struggling.</p>
+    <h3>2. Check how you signed in</h3>
+    <p>With Xtream Codes — server address, username and password — the player fetches channels, films, series and guide together, so the EPG should simply appear. With an M3U playlist, the guide needs its own XMLTV link unless the playlist points to one; without it, no amount of refreshing will invent listings. Our <a href="https://iptvuk.store/guides/xtream-codes/">Xtream Codes guide</a> and <a href="https://iptvuk.store/guides/m3u-playlist/">M3U playlist guide</a> explain both routes; if the login itself is playing up, see <a href="https://iptvuk.store/help/iptv-login-problems/">login problems</a>.</p>
+    <h3>3. Give a fresh login time to load</h3>
+    <p>On a new setup the guide can take a few minutes to download and index. Open it, wait, then open it again. If channels are missing too, start with <a href="https://iptvuk.store/help/iptv-channels-not-loading/">channels not loading</a> and <a href="https://iptvuk.store/help/iptv-not-working/">IPTV not working</a>.</p>
+  </section>
+
+  <section>
+    <h2>Fixing the EPG in TiviMate</h2>
+    <p>TiviMate, covered in our <a href="https://iptvuk.store/iptv-apps/tivimate/">TiviMate page</a>, has the most complete guide controls of any player, which makes it the easiest to repair. Work down this list:</p>
+    <ol class="steps">
+      <li><strong>Force an update.</strong> Open Settings, then EPG, and choose Update EPG. Watch for it to complete, then open the guide. A surprising share of blank guides end here.</li>
+      <li><strong>Check the EPG source.</strong> In Settings, then EPG, then EPG sources, confirm a source is listed and assigned to your playlist. Xtream Codes adds it for you; with M3U you must paste the XMLTV link your provider supplied, checking for typos — one wrong character means an empty guide.</li>
+      <li><strong>Check the refresh settings.</strong> In the same section, set the update interval to daily and make sure automatic updating is on.</li>
+      <li><strong>Refresh the playlist too.</strong> If only some channels are blank, the channel identifiers may have changed. Refresh the playlist itself from its settings so channels and guide are rebuilt from the same fresh data, then update the EPG again.</li>
+      <li><strong>Clear the EPG cache.</strong> If the guide is stuck on old listings, use the option to clear EPG data in the EPG settings, then run Update EPG to download a clean copy. This clears listings only — your login and favourites stay put.</li>
+      <li><strong>Restart properly.</strong> Fully close TiviMate and reopen it, or restart the device, to nudge a stuck download into completing.</li>
+    </ol>
+    <p>One note: the full guide experience is part of TiviMate Premium, so a limited-looking guide on the free version may be a feature limit, not a fault. Either way the subscription matters most — we recommend <a href="https://iptvuk.store/">IPTV UK at iptvuk.store</a>; compare plans on the <a href="https://iptvuk.store/pricing/">pricing page</a>.</p>
+  </section>
+
+  <section>
+    <h2>Fixing the EPG in IPTV Smarters Pro</h2>
+    <p>IPTV Smarters Pro, covered in our <a href="https://iptvuk.store/iptv-apps/iptv-smarters-pro/">IPTV Smarters Pro page</a>, keeps its guide controls simpler, and menu wording shifts between versions and platforms, so treat these as signposts rather than exact labels:</p>
+    <ol class="steps">
+      <li><strong>Refresh the guide.</strong> Open Settings and look for the EPG or TV guide option, then choose to update or re-download the guide. On some versions the refresh sits with the playlist or user settings instead. Afterwards, return to Live TV and open the guide again.</li>
+      <li><strong>Check the guide link on M3U logins.</strong> If you added an M3U playlist, open its settings and confirm the EPG or XMLTV link field is filled with the guide address from your provider. An empty field is the classic cause of a permanently blank guide in Smarters.</li>
+      <li><strong>Log out and back in.</strong> With an Xtream Codes login, signing out and back in forces the app to fetch channels and guide afresh from the server. Keep your server address, username and password to hand before you do it.</li>
+      <li><strong>Clear the app cache — not the data.</strong> In the device settings, under Apps, clear the cache for IPTV Smarters Pro. Cache is temporary files and safe to remove; Clear Data is the destructive one that wipes your login. Then reopen the app and refresh the guide.</li>
+      <li><strong>Update the app.</strong> An old version can mishandle a provider&rsquo;s current guide format. Install the current version from the developer&rsquo;s official route for your device, then refresh again.</li>
+    </ol>
+    <p>If playback stutters alongside it, see <a href="https://iptvuk.store/help/iptv-freezing/">freezing fixes</a> and the <a href="https://iptvuk.store/help/">help centre</a> — a struggling connection starves the guide download too.</p>
+  </section>
+
+  <section>
+    <h2>When the Fault Is Not Yours</h2>
+    <p>Sometimes the problem sits with the provider&rsquo;s guide feed. Tell-tale signs: the guide vanished after working for weeks, it is missing on every device and app at once, or whole categories lost listings together. Test on a second device — a phone is ideal. If it is blank everywhere, stop reinstalling and contact the provider; the feed usually needs refreshing at their end, and they can confirm the correct XMLTV link for M3U users. The <a href="https://iptvuk.store/contact/">contact page</a> and <a href="https://iptvuk.store/faq/">FAQ</a> are the routes in at IPTV UK; the <a href="https://iptvuk.store/about/">about page</a> explains who you are dealing with.</p>
+    <p>Not every channel carries listings: some international or event channels genuinely have none. Judge the guide by your main everyday channels — if those are populated, the EPG is working. Browse the <a href="https://iptvuk.store/iptv-channels/">channel overview</a>, and read <a href="https://iptvuk.store/guides/is-iptv-legal-in-the-uk/">is IPTV legal in the UK?</a> and <a href="https://iptvuk.store/guides/iptv-vs-sky/">IPTV vs Sky</a> if weighing up a switch.</p>
+  </section>
+
+  <section>
+    <h2>Keeping the Guide Healthy</h2>
+    <p>Leave automatic EPG updating on with a daily interval, keep the clock automatic, avoid renaming playlist channels, and refresh playlist and guide together after any provider or password change. The <a href="https://iptvuk.store/guides/iptv-setup/">setup guide</a> and <a href="https://iptvuk.store/guides/">all guides</a> pull the basics together; the <a href="https://iptvuk.store/iptv-apps/">apps overview</a> compares <a href="https://iptvuk.store/iptv-apps/xciptv/">XCIPTV</a>, <a href="https://iptvuk.store/iptv-apps/ibo-player/">IBO Player</a> and <a href="https://iptvuk.store/iptv-apps/smart-iptv/">Smart IPTV</a>. Guides also load fastest on capable hardware — a <a href="https://iptvuk.store/iptv-devices/firestick/">Firestick</a>, <a href="https://iptvuk.store/iptv-devices/android-tv/">Android TV</a> box, <a href="https://iptvuk.store/iptv-devices/smart-tv/">smart TV</a> such as <a href="https://iptvuk.store/iptv-devices/samsung-tv/">Samsung</a> or <a href="https://iptvuk.store/iptv-devices/lg-tv/">LG</a>, <a href="https://iptvuk.store/iptv-devices/apple-tv/">Apple TV</a>, <a href="https://iptvuk.store/iptv-devices/iphone-ipad/">iPhone or iPad</a>, or <a href="https://iptvuk.store/iptv-devices/windows-mac/">Windows and Mac</a> — see <a href="https://iptvuk.store/iptv-devices/">all devices</a>.</p>
+    <table>
+      <thead><tr><th>Fix</th><th>TiviMate</th><th>IPTV Smarters Pro</th></tr></thead>
+      <tbody>
+        <tr><td>Force guide refresh</td><td>Settings &gt; EPG &gt; Update EPG</td><td>Settings &gt; EPG / guide update</td></tr>
+        <tr><td>Add guide link (M3U)</td><td>Settings &gt; EPG &gt; EPG sources</td><td>Playlist settings &gt; EPG / XMLTV link</td></tr>
+        <tr><td>Clear stale listings</td><td>Clear EPG data, then update</td><td>Clear app cache, then refresh</td></tr>
+        <tr><td>Fresh server fetch</td><td>Refresh playlist, then EPG</td><td>Log out and back in</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Frequently Asked Questions</h2>
+    <h3>Why is my EPG blank but channels still play?</h3>
+    <p>Because the guide is a separate listings feed from the streams. The channels can be perfect while the guide download failed, the guide link is missing, or the listings do not match the channel identifiers. Refresh the EPG first, then check the guide source.</p>
+    <h3>How long should the guide take to appear on a new setup?</h3>
+    <p>Usually a few minutes. Large channel lists and slower devices take longer to download and index. If nothing has appeared after a refresh and a restart, check whether you signed in with M3U without adding the XMLTV guide link.</p>
+    <h3>Why are only some channels missing listings?</h3>
+    <p>Those channels&rsquo; identifiers probably do not match the guide file, or those particular channels carry no listings at all. Refresh the playlist and guide together; if everyday channels are still blank afterwards, ask the provider to check their guide mapping.</p>
+    <h3>Will clearing the app fix the guide?</h3>
+    <p>Clearing the cache is safe and sometimes helps. Clearing data wipes your login and settings and should be a last resort. In TiviMate, clearing EPG data specifically is the targeted version of this fix.</p>
+    <h3>Why are programme times an hour out?</h3>
+    <p>Almost always the device time zone. Set date and time to automatic with the United Kingdom time zone, then refresh the guide. British Summer Time changes catch out devices set to a fixed offset.</p>
+  </section>
+
+  <section class="verdict">
+    <h2>The Bottom Line</h2>
+    <p>A missing EPG is rarely a disaster. Refresh the guide, confirm the guide source matches how you signed in, check the clock, and only then suspect the provider. TiviMate gives you the deepest controls for the job; Smarters keeps it simpler but responds to the same logic. Pair either player with a dependable subscription and the guide simply looks after itself. We recommend <a href="https://iptvuk.store/">IPTV UK at iptvuk.store</a> — compare the <a href="https://iptvuk.store/pricing/">pricing plans</a>, check the <a href="https://iptvuk.store/iptv-channels/">channel line-up</a>, and read the <a href="https://iptvuk.store/refund-policy/">refund policy</a>, <a href="https://iptvuk.store/terms-of-service/">terms of service</a> and <a href="https://iptvuk.store/privacy-policy/">privacy policy</a> before you buy. Then refresh that guide and enjoy.</p>
+    <p class="disclaimer">This guide is for information purposes only. Player menus and features change between versions; check the developer&rsquo;s official listing for the current version. See also our <a href="https://iptvuk.store/dmca-policy/">DMCA policy</a> and <a href="https://iptvuk.store/editorial-policy/">editorial policy</a>.</p>
+  </section>
+  </article>
+  </div>
+</main>
+<footer class="explore">
+  <div class="wrap">
+    <h2>Explore More from IPTV UK</h2>
+    <div class="explore-grid">
+      <div class="explore-group">
+        <h3>IPTV UK</h3>
+        <ul>
+          <li><a href="https://iptvuk.store/">IPTV UK Home</a></li>
+          <li><a href="https://iptvuk.store/pricing/">IPTV Pricing</a></li>
+          <li><a href="https://iptvuk.store/iptv-channels/">IPTV Channels</a></li>
+          <li><a href="https://iptvuk.store/faq/">IPTV FAQ</a></li>
+          <li><a href="https://iptvuk.store/about/">About IPTV UK</a></li>
+          <li><a href="https://iptvuk.store/contact/">Contact IPTV UK</a></li>
+        </ul>
+      </div>
+      <div class="explore-group">
+        <h3>Guides</h3>
+        <ul>
+          <li><a href="https://iptvuk.store/guides/">All IPTV Guides</a></li>
+          <li><a href="https://iptvuk.store/guides/what-is-iptv/">What Is IPTV?</a></li>
+          <li><a href="https://iptvuk.store/guides/iptv-setup/">IPTV Setup Guide</a></li>
+          <li><a href="https://iptvuk.store/guides/is-iptv-legal-in-the-uk/">Is IPTV Legal in the UK?</a></li>
+          <li><a href="https://iptvuk.store/guides/iptv-vs-sky/">IPTV vs Sky</a></li>
+          <li><a href="https://iptvuk.store/guides/iptv-internet-speed/">IPTV Internet Speed</a></li>
+          <li><a href="https://iptvuk.store/guides/xtream-codes/">Xtream Codes Guide</a></li>
+          <li><a href="https://iptvuk.store/guides/m3u-playlist/">M3U Playlist Guide</a></li>
+          <li><a href="https://iptvuk.store/guides/epg/">EPG Guide</a></li>
+        </ul>
+      </div>
+      <div class="explore-group">
+        <h3>IPTV Apps</h3>
+        <ul>
+          <li><a href="https://iptvuk.store/iptv-apps/">All IPTV Apps</a></li>
+          <li><a href="https://iptvuk.store/iptv-apps/tivimate/">TiviMate</a></li>
+          <li><a href="https://iptvuk.store/iptv-apps/iptv-smarters-pro/">IPTV Smarters Pro</a></li>
+          <li><a href="https://iptvuk.store/iptv-apps/xciptv/">XCIPTV</a></li>
+          <li><a href="https://iptvuk.store/iptv-apps/ibo-player/">IBO Player</a></li>
+          <li><a href="https://iptvuk.store/iptv-apps/smart-iptv/">Smart IPTV</a></li>
+        </ul>
+      </div>
+      <div class="explore-group">
+        <h3>Devices</h3>
+        <ul>
+          <li><a href="https://iptvuk.store/iptv-devices/">All IPTV Devices</a></li>
+          <li><a href="https://iptvuk.store/iptv-devices/firestick/">Firestick</a></li>
+          <li><a href="https://iptvuk.store/iptv-devices/android-tv/">Android TV</a></li>
+          <li><a href="https://iptvuk.store/iptv-devices/smart-tv/">Smart TV</a></li>
+          <li><a href="https://iptvuk.store/iptv-devices/samsung-tv/">Samsung TV</a></li>
+          <li><a href="https://iptvuk.store/iptv-devices/lg-tv/">LG TV</a></li>
+          <li><a href="https://iptvuk.store/iptv-devices/apple-tv/">Apple TV</a></li>
+          <li><a href="https://iptvuk.store/iptv-devices/iphone-ipad/">iPhone and iPad</a></li>
+          <li><a href="https://iptvuk.store/iptv-devices/windows-mac/">Windows and Mac</a></li>
+        </ul>
+      </div>
+      <div class="explore-group">
+        <h3>Help &amp; Policies</h3>
+        <ul>
+          <li><a href="https://iptvuk.store/help/">IPTV Help Centre</a></li>
+          <li><a href="https://iptvuk.store/help/iptv-not-working/">IPTV Not Working</a></li>
+          <li><a href="https://iptvuk.store/help/iptv-login-problems/">IPTV Login Problems</a></li>
+          <li><a href="https://iptvuk.store/help/iptv-freezing/">IPTV Freezing Fixes</a></li>
+          <li><a href="https://iptvuk.store/help/iptv-epg-not-updating/">EPG Not Updating</a></li>
+          <li><a href="https://iptvuk.store/help/iptv-channels-not-loading/">Channels Not Loading</a></li>
+          <li><a href="https://iptvuk.store/help/iptv-buffering/">IPTV Buffering Fixes</a></li>
+          <li><a href="https://iptvuk.store/terms-of-service/">Terms of Service</a></li>
+          <li><a href="https://iptvuk.store/privacy-policy/">Privacy Policy</a></li>
+          <li><a href="https://iptvuk.store/refund-policy/">Refund Policy</a></li>
+          <li><a href="https://iptvuk.store/dmca-policy/">DMCA Policy</a></li>
+          <li><a href="https://iptvuk.store/editorial-policy/">Editorial Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer-note">&copy; 2026 IPTV UK &mdash; <a href="https://iptvuk.store/">iptvuk.store</a>. This guide is for information purposes only.</p>
+  </div>
+</footer>
+</body>
+</html>
